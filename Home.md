@@ -18,6 +18,7 @@ Para o desenvolvimento do backend, utilizaremos Python. A escolha dessa linguage
 1. Requisições para chamar o script do agente realizar as previsões.
 2. Armazenamento das informações no banco de dados.
 3. Requisições para processar os resultados do agente.
+4. Coletar valores das ações em "tempo real".
 
 # Uso e execução do agente:
 
