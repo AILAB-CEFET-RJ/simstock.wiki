@@ -6,7 +6,7 @@ Atualmente o projeto só conta com um script que faz a previsão e gera um arqui
 Implementaremos o salvamento das informações a partir de um banco de dados para facilitar a escrita e leitura desses dados.
 
 ## Front-end:
-Para o desenvolvimento do front-end, iremos utilizar NodeJs para desenvolver as seguintes funcionalidades:
+Para o desenvolvimento do front-end, iremos utilizar AngularJS para desenvolver as seguintes funcionalidades:
 1. Funcionalidade para o usuário comprar as ações.
 2. Gráfico com as previsões dos valores.
 3. Funcionalidade para o usuário vender as ações.
