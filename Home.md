@@ -5,6 +5,12 @@ Este projeto, visa complementar e adaptar um gente artificial que seja capaz de 
 Atualmente o projeto só conta com um script que faz a previsão e gera um arquivo CSV com os resultados obtidos. Iremos desenvolver uma interface e back-end com o intuito de poder facilitar e demonstrar para o usuário o funcionamento e além disso permitir que pessoas sem tanto conhecimento a respeito do assunto, possam aprender e comparar suas escolhas com a do agente.
 Implementaremos o salvamento das informações a partir de um banco de dados para facilitar a escrita e leitura desses dados.
 
+## Primeiro protótipo da Tela do Simstock
+![image](https://user-images.githubusercontent.com/55825561/228894615-67e654ce-911c-43aa-a468-636c2ad65da0.png)
+[(clique para visualizar no Figma)](https://www.figma.com/file/jsTUPXoZedJeEWmexZhZE1/Untitled?node-id=0%3A1&t=wQWoudz9xQOCChJu-1)
+
+
+
 ## Front-end:
 Para o desenvolvimento do front-end, iremos utilizar AngularJS para desenvolver as seguintes funcionalidades:
 1. Funcionalidade para o usuário comprar as ações.
