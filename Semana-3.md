@@ -12,3 +12,9 @@
 
 ## 4 - Venda de Ações
 ![image](https://user-images.githubusercontent.com/43730116/231614543-9b9c562b-f06b-48e6-afcb-102c7d361ff1.png)
+
+# Empecilhos da semana:
+
+* Chegamos a configurar todo o Docker Compose para conseguir rodar junto o projeto, nosso Banco (postgrees) e o pgAdmin para administrar o banco com interface. Porém tivemos uma dificuldade na execução do container do projeto, enquanto as outras duas funcionavam normalmente. Por enquanto contornamos executando o projeto fora do Compose.
+
+* Ainda estamos buscando maneiras de alocar e acessar os arquivos do projeto dentro do Docker fora do terminal, facilitando a edição dos arquivos.
