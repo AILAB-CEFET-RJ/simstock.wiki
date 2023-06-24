@@ -3,8 +3,6 @@
 
 ![image](https://github.com/MLRG-CEFET-RJ/simstock/assets/48864177/ba733daf-12c5-463c-a7b4-3aa6a8c1d1e1)
 
-![image](https://github.com/MLRG-CEFET-RJ/simstock/assets/48864177/d0aff2b2-36f2-4b44-a377-7724d2687a99)
-
 ## Gráfico das Ações:
 No Gráfico apresentado na imagem abaixo temos o histórico do valor das ações obtidos a partir do scraping, no eixo X temos o horário da ação, enquanto no eixo Y temos o valor da ação. No campo acima do gráfico, onde nessa imagem está representado com a ação "AAPL" selecionada, podemos escolher a ação que o usuário pretende exibir o gráfico de histórico e/ou fazer a Compra/Venda da ação, será melhor explicado posteriormente aqui no manual.
 
