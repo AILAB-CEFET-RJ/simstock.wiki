@@ -1,6 +1,7 @@
 # Interface do Usuário
 
 
+![image](https://github.com/MLRG-CEFET-RJ/simstock/assets/48864177/ba733daf-12c5-463c-a7b4-3aa6a8c1d1e1)
 
 ![image](https://github.com/MLRG-CEFET-RJ/simstock/assets/48864177/d0aff2b2-36f2-4b44-a377-7724d2687a99)
 
