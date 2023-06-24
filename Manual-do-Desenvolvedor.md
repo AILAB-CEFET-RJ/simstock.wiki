@@ -73,10 +73,6 @@ docker stop meu-pgadmin
 ```
 Isso irá parar o container sem removê-lo. Os dados do banco de dados PostgreSQL serão mantidos no diretório C:\docker\postgresql_data e estarão disponíveis novamente quando o container for iniciado novamente com o comando docker start.
 
-### 6. Verificar ip do Windows dentro do Ubuntu WSL:
-```bash
-cat /etc/resolv.conf | grep nameserver | awk '{print $2}'
-```
 
 ## UI
 ### Frontend
