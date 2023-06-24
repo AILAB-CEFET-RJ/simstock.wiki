@@ -78,7 +78,8 @@ Isso irá parar o container sem removê-lo. Os dados do banco de dados PostgreSQ
 cat /etc/resolv.conf | grep nameserver | awk '{print $2}'
 ```
 
-### UI
+## UI
+### Frontend
 É necessário executar o comando npm i chart.js para instalação da dependência
 
 ### Backend
